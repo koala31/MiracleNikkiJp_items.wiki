@@ -1,1 +1,6 @@
-Welcome to the MiracleNikkiJp_items wiki!
+ミラクルニキのアイテム表 [MiracleNikkiJp_chart](https://github.com/koala31/MiracleNikkiJp_chart) で使われるデータです。まだ作り始めたところです。  
+当面このwikiは、雑多なメモ置き場になると思います。  
+ミラクルニキのアイテム表は、現在アルファ版です。このあとベータ版を経てリリースする見込みです。
+
+## メモ置き場
+[アイテム属性の確認方法](アイテム属性の確認方法)  
